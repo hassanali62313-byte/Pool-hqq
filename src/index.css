@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  :root {
+    --ks-bg: #F4F8FF;
+    --ks-card: #FFFFFF;
+    --ks-border: #DBEAFE;
+    --ks-navy: #0F172A;
+    --ks-body: #475569;
+    --ks-primary: #2563EB;
+    --ks-sky: #0EA5E9;
+  }
+
+  html, body {
+    background-color: #F4F8FF;
+    color: #0F172A;
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Quicksand', 'Nunito', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.ks-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DBEAFE;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px -10px rgba(37, 99, 235, 0.12), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+}
+
+.ks-header-gradient {
+  background: linear-gradient(135deg, #FFFFFF 0%, #EFF6FF 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Leaflet Blue & White overrides */
+.leaflet-container {
+  font-family: 'Nunito', sans-serif !important;
+  background-color: #EFF6FF !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px !important;
+  border: 1px solid #DBEAFE !important;
+  box-shadow: 0 12px 28px -8px rgba(37, 99, 235, 0.18) !important;
+  color: #0F172A !important;
+}
+
+.leaflet-popup-tip {
+  background: #FFFFFF !important;
+}
+
+@keyframes sos-ring {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 14px rgba(239, 68, 68, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
+  }
+}
+
+.animate-sos-ring {
+  animation: sos-ring 1.6s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sos-ring,
+  .animate-pulse,
+  .animate-ping {
+    animation: none !important;
+  }
+}

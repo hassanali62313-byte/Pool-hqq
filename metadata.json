@@ -1,0 +1,6 @@
+{
+  "name": "Kinder Shield",
+  "description": "Keeping little ones safe, always. Live GPS safety tracking, safe zones, and instant SOS alerts for families — Powered by TechFinderHQ.",
+  "requestFramePermissions": ["geolocation", "camera", "notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,2650 @@
+{
+  "accounts": {
+    "acc_syed_family": {
+      "id": "acc_syed_family",
+      "passwordHash": "6df361be20c2d0cb4d1e8c5fe05c1bb0:6f6ef14c9f762a383394d93f815073b5d3efc791de24bf3fc943ff03123e07411f65111f672332dc343025bce28587f10d057ab61ecadf011cecabd10ff1e1cb",
+      "pinHash": "7c51ca1c872d1594c2f97f4220139122:9f6c902f872bf050863c0e80f8fa7e1ec1111b6b685686c96be6b21d4e2ae64be61681f314c10a14f2ab6eddec6e94329f234c67918f1e98146a85924f61cdfb",
+      "profile": {
+        "id": "acc_syed_family",
+        "name": "Syed",
+        "phone": "+92 300 1234567",
+        "email": "syed@kindershield.pk",
+        "relationship": "Father",
+        "role": "parent",
+        "twoFactorEnabled": true,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-16T13:22:09.424Z"
+      },
+      "kids": [
+        {
+          "id": "kid_ayesha",
+          "name": "Ayesha",
+          "age": 8,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_ayesha_1796044342170.jpg",
+          "school": "Beacon High School",
+          "className": "Grade 3-B",
+          "bloodGroup": "O+",
+          "allergies": "Peanuts",
+          "pickupPersons": [
+            "Syed (Father)",
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_882341",
+          "chipId": "KS-882341",
+          "deviceType": "watch",
+          "status": "safe",
+          "statusLabel": "At School",
+          "currentPlace": "School - Beacon High",
+          "lat": 34.184257,
+          "lng": 73.235882,
+          "speedKmh": 0.4,
+          "gpsAccuracyM": 4,
+          "etaLabel": "12 min to Home",
+          "batteryPct": 86,
+          "batteryHealthPct": 97,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T13:46:15.037Z",
+          "stepsToday": 4644,
+          "distanceKmToday": 2.9,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T09:52:09.424Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1725,
+              "lng": 73.2248,
+              "timestamp": "2026-11-30T10:02:09.424Z",
+              "speedKmh": 18,
+              "placeName": "Mansehra Rd"
+            },
+            {
+              "lat": 34.1786,
+              "lng": 73.2304,
+              "timestamp": "2026-11-30T10:10:09.424Z",
+              "speedKmh": 22,
+              "placeName": "Mandian Chowk"
+            },
+            {
+              "lat": 34.1842,
+              "lng": 73.2356,
+              "timestamp": "2026-11-30T10:17:09.424Z",
+              "speedKmh": 0.4,
+              "placeName": "School - Beacon High"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_a1",
+              "timeLabel": "7:42 AM",
+              "title": "Left Home",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_a2",
+              "timeLabel": "8:05 AM",
+              "title": "Arrived School",
+              "placeName": "School - Beacon High",
+              "type": "arrived"
+            }
+          ],
+          "todayPickup": {
+            "personName": "Mother",
+            "phone": "+92 300 1112222",
+            "relationship": "Mother",
+            "codeWord": "Sunny Mango",
+            "schoolNotifiedAt": "2026-11-30T12:37:09.424Z"
+          }
+        },
+        {
+          "id": "kid_hira",
+          "name": "Hira",
+          "age": 5,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_hira_1796044342612.jpg",
+          "school": "Little Stars Montessori",
+          "className": "KG-Blue",
+          "bloodGroup": "B+",
+          "allergies": "Dust",
+          "pickupPersons": [
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_773920",
+          "chipId": "KS-773920",
+          "deviceType": "pony_clip",
+          "status": "safe",
+          "statusLabel": "At Park",
+          "currentPlace": "Ladies & Kids Park",
+          "lat": 34.174085,
+          "lng": 73.229176,
+          "speedKmh": 1.1,
+          "gpsAccuracyM": 5,
+          "etaLabel": "6 min to Home",
+          "batteryPct": 74,
+          "batteryHealthPct": 95,
+          "signalBars": 3,
+          "firmwareVersion": "v2.4.0",
+          "lastSyncAt": "2026-11-30T13:46:15.037Z",
+          "stepsToday": 3848,
+          "distanceKmToday": 2.1,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T11:52:09.424Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1712,
+              "lng": 73.2255,
+              "timestamp": "2026-11-30T12:07:09.424Z",
+              "speedKmh": 4.1,
+              "placeName": "Park Walk"
+            },
+            {
+              "lat": 34.1739,
+              "lng": 73.2292,
+              "timestamp": "2026-11-30T12:17:09.424Z",
+              "speedKmh": 1.1,
+              "placeName": "Ladies & Kids Park"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_h1",
+              "timeLabel": "10:00 AM",
+              "title": "Left Home with Mother",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_h2",
+              "timeLabel": "10:18 AM",
+              "title": "Arrived Park",
+              "placeName": "Ladies & Kids Park",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_home",
+          "name": "Home (Abbottabad)",
+          "presetType": "home",
+          "address": "Supply Bazaar Road, Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "radiusM": 160,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        },
+        {
+          "id": "zone_school",
+          "name": "School - Beacon High",
+          "presetType": "school",
+          "address": "Mandian Main Campus, Abbottabad",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "radiusM": 220,
+          "kidIds": [
+            "kid_ayesha"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": true,
+          "schoolHoursRange": "07:30 - 14:30"
+        },
+        {
+          "id": "zone_park",
+          "name": "Ladies & Kids Park",
+          "presetType": "park",
+          "address": "Jinnahabad Park Sector, Abbottabad",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "08:00 - 20:00"
+        },
+        {
+          "id": "zone_grandma",
+          "name": "Grandma's House",
+          "presetType": "grandma",
+          "address": "Bilal Town Lane 4, Abbottabad",
+          "lat": 34.1615,
+          "lng": 73.214,
+          "radiusM": 150,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_1",
+          "type": "zone",
+          "title": "Ayesha arrived at School - Beacon High",
+          "message": "Watch KS-882341 entered the 220m safe zone on schedule.",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "locationName": "School - Beacon High",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "createdAt": "2026-11-30T10:17:09.424Z",
+          "status": "resolved",
+          "read": true
+        },
+        {
+          "id": "al_2",
+          "type": "zone",
+          "title": "Hira arrived at Ladies & Kids Park",
+          "message": "Pony Clip KS-773920 entered Ladies & Kids Park safe zone.",
+          "kidId": "kid_hira",
+          "kidName": "Hira",
+          "locationName": "Ladies & Kids Park",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "createdAt": "2026-11-30T12:17:09.424Z",
+          "status": "resolved",
+          "read": false
+        },
+        {
+          "id": "al_3",
+          "type": "system",
+          "title": "Daily 8:00 PM Summary Enabled",
+          "message": "Automatic evening safety digest is active for all 3 kids.",
+          "kidId": "kid_ali",
+          "kidName": "All Kids",
+          "locationName": "Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "createdAt": "2026-11-30T09:22:09.424Z",
+          "status": "resolved",
+          "read": true
+        }
+      ],
+      "voiceMessages": [
+        {
+          "id": "vm_1",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "text": "I am coming",
+          "sentAt": "2026-11-30T12:32:09.424Z",
+          "delivered": true
+        }
+      ],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_hassan_family": {
+      "id": "acc_hassan_family",
+      "passwordHash": "a03a825d1601f0ec9440a9d722b776ed:0f4e5ccf3a77bcbbe289bdec00094afdd7bd916a74b1318d18dbbb93bf5e8c21283e08d138da3f42745d041344aa1eecd0f65da93f01c0f68516a8be93b5b60f",
+      "pinHash": "2b908ce182efdd88add54454edad45e0:c8088dc216cfe3e581fb6bec65fe4888a24c881c6845b2f3ff5c8769d1e9e2363d680cec957f0d1fcfd35ee8c485fe9fea67fe4a515de19ef8ef7811b08c2b1b",
+      "profile": {
+        "id": "acc_hassan_family",
+        "name": "Hassan",
+        "phone": "+92 300 7654321",
+        "email": "hassa@KinderShield",
+        "relationship": "Father",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-16T13:52:24.779Z"
+      },
+      "kids": [
+        {
+          "id": "kid_ayesha",
+          "name": "Ayesha",
+          "age": 8,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_ayesha_1796044342170.jpg",
+          "school": "Beacon High School",
+          "className": "Grade 3-B",
+          "bloodGroup": "O+",
+          "allergies": "Peanuts",
+          "pickupPersons": [
+            "Syed (Father)",
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_882341",
+          "chipId": "KS-882341",
+          "deviceType": "watch",
+          "status": "safe",
+          "statusLabel": "At School",
+          "currentPlace": "School - Beacon High",
+          "lat": 34.184366,
+          "lng": 73.235855,
+          "speedKmh": 0.4,
+          "gpsAccuracyM": 4,
+          "etaLabel": "12 min to Home",
+          "batteryPct": 86,
+          "batteryHealthPct": 97,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 4713,
+          "distanceKmToday": 2.9,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T10:22:24.779Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1725,
+              "lng": 73.2248,
+              "timestamp": "2026-11-30T10:32:24.779Z",
+              "speedKmh": 18,
+              "placeName": "Mansehra Rd"
+            },
+            {
+              "lat": 34.1786,
+              "lng": 73.2304,
+              "timestamp": "2026-11-30T10:40:24.779Z",
+              "speedKmh": 22,
+              "placeName": "Mandian Chowk"
+            },
+            {
+              "lat": 34.1842,
+              "lng": 73.2356,
+              "timestamp": "2026-11-30T10:47:24.779Z",
+              "speedKmh": 0.4,
+              "placeName": "School - Beacon High"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_a1",
+              "timeLabel": "7:42 AM",
+              "title": "Left Home",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_a2",
+              "timeLabel": "8:05 AM",
+              "title": "Arrived School",
+              "placeName": "School - Beacon High",
+              "type": "arrived"
+            }
+          ],
+          "todayPickup": {
+            "personName": "Mother",
+            "phone": "+92 300 1112222",
+            "relationship": "Mother",
+            "codeWord": "Sunny Mango",
+            "schoolNotifiedAt": "2026-11-30T13:07:24.779Z"
+          }
+        },
+        {
+          "id": "kid_ali",
+          "name": "Ali",
+          "age": 6,
+          "gender": "Boy",
+          "photoUrl": "/src/assets/images/avatar_ali_1796044343777.jpg",
+          "school": "Beacon High School",
+          "className": "Grade 1-A",
+          "bloodGroup": "A+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Syed (Father)",
+            "Father (+92 300 3334444)"
+          ],
+          "deviceId": "dev_ks_991203",
+          "chipId": "KS-991203",
+          "deviceType": "bracelet",
+          "status": "safe",
+          "statusLabel": "At Home",
+          "currentPlace": "Home (Abbottabad)",
+          "lat": 34.168866,
+          "lng": 73.222142,
+          "speedKmh": 0,
+          "gpsAccuracyM": 3,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 92,
+          "batteryHealthPct": 99,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 3045,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T10:42:24.779Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1649,
+              "lng": 73.2175,
+              "timestamp": "2026-11-30T11:42:24.779Z",
+              "speedKmh": 4.5,
+              "placeName": "Morning Walk"
+            },
+            {
+              "lat": 34.1615,
+              "lng": 73.214,
+              "timestamp": "2026-11-30T11:57:24.779Z",
+              "speedKmh": 0.2,
+              "placeName": "Grandma's House"
+            },
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T13:22:24.779Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_l1",
+              "timeLabel": "9:10 AM",
+              "title": "Visited Grandma's House",
+              "placeName": "Grandma's House",
+              "type": "arrived"
+            },
+            {
+              "id": "tl_l2",
+              "timeLabel": "10:35 AM",
+              "title": "Returned Home",
+              "placeName": "Home (Abbottabad)",
+              "type": "arrived"
+            }
+          ]
+        },
+        {
+          "id": "kid_hira",
+          "name": "Hira",
+          "age": 5,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_hira_1796044342612.jpg",
+          "school": "Little Stars Montessori",
+          "className": "KG-Blue",
+          "bloodGroup": "B+",
+          "allergies": "Dust",
+          "pickupPersons": [
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_773920",
+          "chipId": "KS-773920",
+          "deviceType": "pony_clip",
+          "status": "safe",
+          "statusLabel": "At Park",
+          "currentPlace": "Ladies & Kids Park",
+          "lat": 34.173739,
+          "lng": 73.229279,
+          "speedKmh": 1.1,
+          "gpsAccuracyM": 5,
+          "etaLabel": "6 min to Home",
+          "batteryPct": 74,
+          "batteryHealthPct": 95,
+          "signalBars": 3,
+          "firmwareVersion": "v2.4.0",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 3974,
+          "distanceKmToday": 2.1,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T12:22:24.779Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1712,
+              "lng": 73.2255,
+              "timestamp": "2026-11-30T12:37:24.779Z",
+              "speedKmh": 4.1,
+              "placeName": "Park Walk"
+            },
+            {
+              "lat": 34.1739,
+              "lng": 73.2292,
+              "timestamp": "2026-11-30T12:47:24.779Z",
+              "speedKmh": 1.1,
+              "placeName": "Ladies & Kids Park"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_h1",
+              "timeLabel": "10:00 AM",
+              "title": "Left Home with Mother",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_h2",
+              "timeLabel": "10:18 AM",
+              "title": "Arrived Park",
+              "placeName": "Ladies & Kids Park",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_home",
+          "name": "Home (Abbottabad)",
+          "presetType": "home",
+          "address": "Supply Bazaar Road, Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "radiusM": 160,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        },
+        {
+          "id": "zone_school",
+          "name": "School - Beacon High",
+          "presetType": "school",
+          "address": "Mandian Main Campus, Abbottabad",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "radiusM": 220,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": true,
+          "schoolHoursRange": "07:30 - 14:30"
+        },
+        {
+          "id": "zone_park",
+          "name": "Ladies & Kids Park",
+          "presetType": "park",
+          "address": "Jinnahabad Park Sector, Abbottabad",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "08:00 - 20:00"
+        },
+        {
+          "id": "zone_grandma",
+          "name": "Grandma's House",
+          "presetType": "grandma",
+          "address": "Bilal Town Lane 4, Abbottabad",
+          "lat": 34.1615,
+          "lng": 73.214,
+          "radiusM": 150,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_1",
+          "type": "zone",
+          "title": "Ayesha arrived at School - Beacon High",
+          "message": "Watch KS-882341 entered the 220m safe zone on schedule.",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "locationName": "School - Beacon High",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "createdAt": "2026-11-30T10:47:24.779Z",
+          "status": "resolved",
+          "read": true
+        },
+        {
+          "id": "al_2",
+          "type": "zone",
+          "title": "Hira arrived at Ladies & Kids Park",
+          "message": "Pony Clip KS-773920 entered Ladies & Kids Park safe zone.",
+          "kidId": "kid_hira",
+          "kidName": "Hira",
+          "locationName": "Ladies & Kids Park",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "createdAt": "2026-11-30T12:47:24.779Z",
+          "status": "resolved",
+          "read": false
+        },
+        {
+          "id": "al_3",
+          "type": "system",
+          "title": "Daily 8:00 PM Summary Enabled",
+          "message": "Automatic evening safety digest is active for all 3 kids.",
+          "kidId": "kid_ali",
+          "kidName": "All Kids",
+          "locationName": "Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "createdAt": "2026-11-30T09:52:24.779Z",
+          "status": "resolved",
+          "read": true
+        }
+      ],
+      "voiceMessages": [
+        {
+          "id": "vm_1",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "text": "I am coming",
+          "sentAt": "2026-11-30T13:02:24.779Z",
+          "delivered": true
+        }
+      ],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_1": {
+      "id": "acc_bot_1",
+      "passwordHash": "4ef44fce218553b545f9dfbc5887ca2d:47c8078ef359006a589262ee11feb7c67f041e8a1a6d60112efcb44aa4499df14e03fc912a4973c2b2cb260b6e6a8af53daaef9220a185cf385551c0700ce4c1",
+      "pinHash": "81b5d05262ef6385d692eb8ae2e70071:1756c8e0fecb4447254193a9cf7593c085c1f15ba2073f780b5fc4ecbb190e6cf5c8eba8986a2f52aed43483812fe4e8eb69a1c46e0ff94dadcf52ad06dd549b",
+      "profile": {
+        "id": "acc_bot_1",
+        "name": "Zara Bot (Lahore)",
+        "phone": "+92 301 1000001",
+        "email": "bot1@kindershield.bot",
+        "relationship": "Mother",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.065Z",
+        "isBot": true,
+        "botScenario": "Safe at School · Smart Watch",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot1_bilal",
+          "name": "Bilal",
+          "age": 7,
+          "gender": "Boy",
+          "photoUrl": "",
+          "school": "Lahore Model School",
+          "className": "Grade 3",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Zara Bot (Lahore)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100001",
+          "chipId": "KS-100001",
+          "deviceType": "watch",
+          "status": "safe",
+          "statusLabel": "At School",
+          "currentPlace": "Home (Lahore)",
+          "lat": 31.5204,
+          "lng": 74.3587,
+          "speedKmh": 0.3,
+          "gpsAccuracyM": 4,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 89,
+          "batteryHealthPct": 96,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:05:00.065Z",
+          "stepsToday": 2100,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 31.5204,
+              "lng": 74.3587,
+              "timestamp": "2026-11-30T12:36:00.065Z",
+              "speedKmh": 0,
+              "placeName": "Home (Lahore)"
+            },
+            {
+              "lat": 31.5204,
+              "lng": 74.3587,
+              "timestamp": "2026-11-30T14:01:00.065Z",
+              "speedKmh": 3.1,
+              "placeName": "Home (Lahore)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot1_bilal_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Home (Lahore)",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_1_home",
+          "name": "Home (Lahore)",
+          "presetType": "home",
+          "address": "Sector Central, Lahore",
+          "lat": 31.5204,
+          "lng": 74.3587,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot1_bilal"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_1_0",
+          "type": "system",
+          "title": "Bilal (KS-100001) online in Lahore",
+          "message": "Bot Test Scenario: Safe at School · Smart Watch",
+          "kidId": "kid_bot1_bilal",
+          "kidName": "Bilal",
+          "locationName": "Home (Lahore)",
+          "lat": 31.5204,
+          "lng": 74.3587,
+          "createdAt": "2026-11-30T13:56:00.065Z",
+          "status": "resolved",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_2": {
+      "id": "acc_bot_2",
+      "passwordHash": "169af0aa3bdcd539a93f6c4fb4316bbd:b511be43ac9e3093453434b0e6551ef451fff4e72b4a7890c5da54aeebaf59ddf951990385a91e5cbe7bcbd2f6fb17a31ae68a4083df29580b3c9c5822b094d2",
+      "pinHash": "0f0108160c2e2645e29384bb20966a13:76c999435567ae250b6278985d03dd8a8459e69363960c1e623b36596dd624ca27ca195747fbbc0d3d141d77eb062837313cc1ab0805fbc3db44de4a12e75652",
+      "profile": {
+        "id": "acc_bot_2",
+        "name": "Omar Bot (Islamabad)",
+        "phone": "+92 302 2000002",
+        "email": "bot2@kindershield.bot",
+        "relationship": "Father",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.275Z",
+        "isBot": true,
+        "botScenario": "Moving Commute · Safety Bracelet",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot2_sana",
+          "name": "Sana",
+          "age": 9,
+          "gender": "Girl",
+          "photoUrl": "",
+          "school": "Islamabad Model School",
+          "className": "Grade 5",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Omar Bot (Islamabad)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100002",
+          "chipId": "KS-100002",
+          "deviceType": "bracelet",
+          "status": "moving",
+          "statusLabel": "On the Way",
+          "currentPlace": "F-7 Markaz Route, Islamabad",
+          "lat": 33.7235,
+          "lng": 73.0453,
+          "speedKmh": 14.5,
+          "gpsAccuracyM": 4,
+          "etaLabel": "8 min to Home",
+          "batteryPct": 76,
+          "batteryHealthPct": 96,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:05:00.275Z",
+          "stepsToday": 2100,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 33.7215,
+              "lng": 73.0433,
+              "timestamp": "2026-11-30T12:36:00.275Z",
+              "speedKmh": 0,
+              "placeName": "Home (Islamabad)"
+            },
+            {
+              "lat": 33.7235,
+              "lng": 73.0453,
+              "timestamp": "2026-11-30T14:01:00.275Z",
+              "speedKmh": 3.1,
+              "placeName": "F-7 Markaz Route, Islamabad"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot2_sana_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "F-7 Markaz Route, Islamabad",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_2_home",
+          "name": "Home (Islamabad)",
+          "presetType": "home",
+          "address": "Sector Central, Islamabad",
+          "lat": 33.7215,
+          "lng": 73.0433,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot2_sana"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_2_0",
+          "type": "system",
+          "title": "Sana (KS-100002) online in Islamabad",
+          "message": "Bot Test Scenario: Moving Commute · Safety Bracelet",
+          "kidId": "kid_bot2_sana",
+          "kidName": "Sana",
+          "locationName": "F-7 Markaz Route, Islamabad",
+          "lat": 33.7235,
+          "lng": 73.0453,
+          "createdAt": "2026-11-30T13:56:00.275Z",
+          "status": "resolved",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_3": {
+      "id": "acc_bot_3",
+      "passwordHash": "01987df5d095e3c391d00bb4f9372c91:5e7c3333edcb4d5ec1f5ff81eacb34ab466d56eebaa49328a4eee741535855839a8871e3ee3b0fbeeeb19fd56dcbffd4a4212b8acbbab4cdbc82a8d96f99c9c0",
+      "pinHash": "899725505e604a43afbb686617ee99bf:7bba9672b604d80066046f54a5e083852b86247d0a8bf745f493695aad4ee375f7e76e05941038610eccb8493c8cee18051cab7d0ffb576868972d24afa961ab",
+      "profile": {
+        "id": "acc_bot_3",
+        "name": "Fatima Bot (Karachi)",
+        "phone": "+92 303 3000003",
+        "email": "bot3@kindershield.bot",
+        "relationship": "Mother",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.445Z",
+        "isBot": true,
+        "botScenario": "Outside Safe Zone Alert · Pony Clip",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot3_zain",
+          "name": "Zain",
+          "age": 6,
+          "gender": "Boy",
+          "photoUrl": "",
+          "school": "Karachi Model School",
+          "className": "Grade 2",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Fatima Bot (Karachi)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100003",
+          "chipId": "KS-100003",
+          "deviceType": "pony_clip",
+          "status": "outside_zone",
+          "statusLabel": "Outside Zone",
+          "currentPlace": "Clifton Block 5 Rd, Karachi",
+          "lat": 24.8248,
+          "lng": 67.0409,
+          "speedKmh": 4.2,
+          "gpsAccuracyM": 4,
+          "etaLabel": "8 min to Home",
+          "batteryPct": 68,
+          "batteryHealthPct": 96,
+          "signalBars": 3,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:05:00.445Z",
+          "stepsToday": 2100,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 24.8138,
+              "lng": 67.0299,
+              "timestamp": "2026-11-30T12:36:00.445Z",
+              "speedKmh": 0,
+              "placeName": "Home (Karachi)"
+            },
+            {
+              "lat": 24.8248,
+              "lng": 67.0409,
+              "timestamp": "2026-11-30T14:01:00.445Z",
+              "speedKmh": 3.1,
+              "placeName": "Clifton Block 5 Rd, Karachi"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot3_zain_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Clifton Block 5 Rd, Karachi",
+              "type": "zone_alert"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_3_home",
+          "name": "Home (Karachi)",
+          "presetType": "home",
+          "address": "Sector Central, Karachi",
+          "lat": 24.8138,
+          "lng": 67.0299,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot3_zain"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_3_0",
+          "type": "zone",
+          "title": "Zain outside safe zone",
+          "message": "Bot Test Scenario: Outside Safe Zone Alert · Pony Clip",
+          "kidId": "kid_bot3_zain",
+          "kidName": "Zain",
+          "locationName": "Clifton Block 5 Rd, Karachi",
+          "lat": 24.8248,
+          "lng": 67.0409,
+          "createdAt": "2026-11-30T13:56:00.445Z",
+          "status": "active",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_4": {
+      "id": "acc_bot_4",
+      "passwordHash": "9325b453fe4e362296083f4ea2cf6a28:14c28438d3a8005d5395c57090b8cee774f401cf7691dd9480fd95d4d39227f76d0dab8b45108667e500729db08fa5ac8315a7a54df798ab407790d868225716",
+      "pinHash": "e414d35b661739130f1e770ce8d362fc:8137d47b942e2e31e810ec0f9d073597295caf46c030b86f71109c65f5ef64878c5038267b165330f8e9b1fbc7744a6fd1572b211cbd1bfaa62bcafb181af51c",
+      "profile": {
+        "id": "acc_bot_4",
+        "name": "Usman Bot (Rawalpindi)",
+        "phone": "+92 304 4000004",
+        "email": "bot4@kindershield.bot",
+        "relationship": "Father",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "free",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.617Z",
+        "isBot": true,
+        "botScenario": "Low Battery (<20%) · Free Plan",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot4_mina",
+          "name": "Mina",
+          "age": 5,
+          "gender": "Girl",
+          "photoUrl": "",
+          "school": "Rawalpindi Model School",
+          "className": "Grade 1",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Usman Bot (Rawalpindi)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100004",
+          "chipId": "KS-100004",
+          "deviceType": "watch",
+          "status": "low_battery",
+          "statusLabel": "Low Battery",
+          "currentPlace": "Home (Rawalpindi)",
+          "lat": 33.597261,
+          "lng": 73.048047,
+          "speedKmh": 0.3,
+          "gpsAccuracyM": 4,
+          "etaLabel": "8 min to Home",
+          "batteryPct": 15,
+          "batteryHealthPct": 78,
+          "signalBars": 2,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 2165,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 33.5973,
+              "lng": 73.0479,
+              "timestamp": "2026-11-30T12:36:00.617Z",
+              "speedKmh": 0,
+              "placeName": "Home (Rawalpindi)"
+            },
+            {
+              "lat": 33.5973,
+              "lng": 73.0479,
+              "timestamp": "2026-11-30T14:01:00.617Z",
+              "speedKmh": 3.1,
+              "placeName": "Home (Rawalpindi)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot4_mina_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Home (Rawalpindi)",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_4_home",
+          "name": "Home (Rawalpindi)",
+          "presetType": "home",
+          "address": "Sector Central, Rawalpindi",
+          "lat": 33.5973,
+          "lng": 73.0479,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot4_mina"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_4_0",
+          "type": "battery",
+          "title": "Mina chip battery low (15%)",
+          "message": "Bot Test Scenario: Low Battery (<20%) · Free Plan",
+          "kidId": "kid_bot4_mina",
+          "kidName": "Mina",
+          "locationName": "Home (Rawalpindi)",
+          "lat": 33.5973,
+          "lng": 73.0479,
+          "createdAt": "2026-11-30T13:56:00.617Z",
+          "status": "active",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_5": {
+      "id": "acc_bot_5",
+      "passwordHash": "2cff221c43a0af5341661044cc1a656a:37e7aca0b93893b4335a19c9110fbbdb5d1959ce3eb114c030f914ce78151611db013a5f2db12b1200da3f069badaa89de9e3e0ee3d377f6d01d7f75a6408bea",
+      "pinHash": "cb65ec0868707bc44832d834edddf731:94966ebdfe6632b7dd73b3af2236d7f906597dd6023136fc36ba5fb32f9c0ec7897d5182118d79cd40d88f39652cfe08a89b9a158c15aaa11f2747f23187bac1",
+      "profile": {
+        "id": "acc_bot_5",
+        "name": "Sana Bot (Multi-Kid)",
+        "phone": "+92 305 5000005",
+        "email": "bot5@kindershield.bot",
+        "relationship": "Mother",
+        "role": "parent",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.777Z",
+        "isBot": true,
+        "botScenario": "2 Kids Dual-Device Test · Watch + Clip",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot5_hamza",
+          "name": "Hamza",
+          "age": 10,
+          "gender": "Boy",
+          "photoUrl": "",
+          "school": "Abbottabad Model School",
+          "className": "Grade 6",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Sana Bot (Multi-Kid)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100005",
+          "chipId": "KS-100005",
+          "deviceType": "watch",
+          "status": "safe",
+          "statusLabel": "At School",
+          "currentPlace": "Home (Abbottabad)",
+          "lat": 34.1735,
+          "lng": 73.2281,
+          "speedKmh": 0.3,
+          "gpsAccuracyM": 4,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 91,
+          "batteryHealthPct": 96,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:05:00.777Z",
+          "stepsToday": 2100,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1735,
+              "lng": 73.2281,
+              "timestamp": "2026-11-30T12:36:00.777Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1735,
+              "lng": 73.2281,
+              "timestamp": "2026-11-30T14:01:00.777Z",
+              "speedKmh": 3.1,
+              "placeName": "Home (Abbottabad)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot5_hamza_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Home (Abbottabad)",
+              "type": "arrived"
+            }
+          ]
+        },
+        {
+          "id": "kid_bot5_noor",
+          "name": "Noor",
+          "age": 4,
+          "gender": "Girl",
+          "photoUrl": "",
+          "school": "Abbottabad Model School",
+          "className": "Grade 1",
+          "bloodGroup": "B+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Sana Bot (Multi-Kid)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100006",
+          "chipId": "KS-100006",
+          "deviceType": "pony_clip",
+          "status": "safe",
+          "statusLabel": "At Home",
+          "currentPlace": "Home (Abbottabad)",
+          "lat": 34.1745,
+          "lng": 73.2271,
+          "speedKmh": 0.3,
+          "gpsAccuracyM": 4,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 84,
+          "batteryHealthPct": 96,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:04:00.777Z",
+          "stepsToday": 3050,
+          "distanceKmToday": 2.2,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1735,
+              "lng": 73.2281,
+              "timestamp": "2026-11-30T12:36:00.777Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1745,
+              "lng": 73.2271,
+              "timestamp": "2026-11-30T14:01:00.777Z",
+              "speedKmh": 3.1,
+              "placeName": "Home (Abbottabad)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot5_noor_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Home (Abbottabad)",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_5_home",
+          "name": "Home (Abbottabad)",
+          "presetType": "home",
+          "address": "Sector Central, Abbottabad",
+          "lat": 34.1735,
+          "lng": 73.2281,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot5_hamza",
+            "kid_bot5_noor"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_5_0",
+          "type": "system",
+          "title": "Hamza (KS-100005) online in Abbottabad",
+          "message": "Bot Test Scenario: 2 Kids Dual-Device Test · Watch + Clip",
+          "kidId": "kid_bot5_hamza",
+          "kidName": "Hamza",
+          "locationName": "Home (Abbottabad)",
+          "lat": 34.1735,
+          "lng": 73.2281,
+          "createdAt": "2026-11-30T13:56:00.777Z",
+          "status": "resolved",
+          "read": false
+        },
+        {
+          "id": "al_acc_bot_5_1",
+          "type": "system",
+          "title": "Noor (KS-100006) online in Abbottabad",
+          "message": "Bot Test Scenario: 2 Kids Dual-Device Test · Watch + Clip",
+          "kidId": "kid_bot5_noor",
+          "kidName": "Noor",
+          "locationName": "Home (Abbottabad)",
+          "lat": 34.1745,
+          "lng": 73.2271,
+          "createdAt": "2026-11-30T13:51:00.777Z",
+          "status": "resolved",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_bot_6": {
+      "id": "acc_bot_6",
+      "passwordHash": "7d20377dc278beff75b5d314243c16d9:b1b172a4aaa95d1348bb0d6201f6afee14db283657ab492c9ac3a87396a0420057cada3804ee4a823147603441e0fe503c2152c1bd7548fc85934e24e277a299",
+      "pinHash": "e58831c6be32cdf046e3947618e51af2:8952c034235b0dc7831038df0f95d374646eb1a2bfb9cf0a574b5dee7777d86f6d6bcafe61555f3d472ae9ef75810552f9b2fa1d27d82e83858f9099c240fda5",
+      "profile": {
+        "id": "acc_bot_6",
+        "name": "Tariq Bot (Guardian)",
+        "phone": "+92 306 6000006",
+        "email": "bot6@kindershield.bot",
+        "relationship": "Grandfather",
+        "role": "guardian",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-30T02:06:00.949Z",
+        "isBot": true,
+        "botScenario": "View-Only Guardian Role Test",
+        "suspended": false
+      },
+      "kids": [
+        {
+          "id": "kid_bot6_eman",
+          "name": "Eman",
+          "age": 8,
+          "gender": "Girl",
+          "photoUrl": "",
+          "school": "Peshawar Model School",
+          "className": "Grade 4",
+          "bloodGroup": "O+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Tariq Bot (Guardian)",
+            "Emergency Contact 1"
+          ],
+          "deviceId": "dev_ks-100007",
+          "chipId": "KS-100007",
+          "deviceType": "bracelet",
+          "status": "safe",
+          "statusLabel": "At Home",
+          "currentPlace": "Home (Peshawar)",
+          "lat": 34.0151,
+          "lng": 71.5249,
+          "speedKmh": 0.3,
+          "gpsAccuracyM": 4,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 95,
+          "batteryHealthPct": 96,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:05:00.949Z",
+          "stepsToday": 2100,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.0151,
+              "lng": 71.5249,
+              "timestamp": "2026-11-30T12:36:00.949Z",
+              "speedKmh": 0,
+              "placeName": "Home (Peshawar)"
+            },
+            {
+              "lat": 34.0151,
+              "lng": 71.5249,
+              "timestamp": "2026-11-30T14:01:00.949Z",
+              "speedKmh": 3.1,
+              "placeName": "Home (Peshawar)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_kid_bot6_eman_1",
+              "timeLabel": "8:00 AM",
+              "title": "Bot Chip Online",
+              "placeName": "Home (Peshawar)",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_acc_bot_6_home",
+          "name": "Home (Peshawar)",
+          "presetType": "home",
+          "address": "Sector Central, Peshawar",
+          "lat": 34.0151,
+          "lng": 71.5249,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_bot6_eman"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_acc_bot_6_0",
+          "type": "system",
+          "title": "Eman (KS-100007) online in Peshawar",
+          "message": "Bot Test Scenario: View-Only Guardian Role Test",
+          "kidId": "kid_bot6_eman",
+          "kidName": "Eman",
+          "locationName": "Home (Peshawar)",
+          "lat": 34.0151,
+          "lng": 71.5249,
+          "createdAt": "2026-11-30T13:56:00.949Z",
+          "status": "resolved",
+          "read": false
+        }
+      ],
+      "voiceMessages": [],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    },
+    "acc_superadmin": {
+      "id": "acc_superadmin",
+      "passwordHash": "",
+      "pinHash": "d399d8b81a976844f6c1c72cc50e5c97:393f9a1e681dd59b9e401fc83d6b593279eb84c5e70cf40cb97963690757620bf55c47fc5bb9d9d4aff4d4cc214d3aeb892443944c5a5c2dda6831857529c635",
+      "profile": {
+        "id": "acc_superadmin",
+        "name": "Super Administrator",
+        "phone": "+92 300 0000001",
+        "email": "superadmin@KinderShield",
+        "relationship": "Super Administrator",
+        "role": "superadmin",
+        "twoFactorEnabled": false,
+        "pinConfigured": true,
+        "plan": "plus",
+        "paymentMethod": "jazzcash",
+        "retentionDays": 30,
+        "locationVisibility": "parent_and_guardians",
+        "notifications": {
+          "sos": true,
+          "zone": true,
+          "lowBattery": true,
+          "dailySummary": true,
+          "fallDetection": true
+        },
+        "createdAt": "2026-11-16T14:06:01.103Z",
+        "isBot": false
+      },
+      "kids": [
+        {
+          "id": "kid_ayesha",
+          "name": "Ayesha",
+          "age": 8,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_ayesha_1796044342170.jpg",
+          "school": "Beacon High School",
+          "className": "Grade 3-B",
+          "bloodGroup": "O+",
+          "allergies": "Peanuts",
+          "pickupPersons": [
+            "Syed (Father)",
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_882341",
+          "chipId": "KS-882341",
+          "deviceType": "watch",
+          "status": "safe",
+          "statusLabel": "At School",
+          "currentPlace": "School - Beacon High",
+          "lat": 34.183728,
+          "lng": 73.235953,
+          "speedKmh": 0.4,
+          "gpsAccuracyM": 4,
+          "etaLabel": "12 min to Home",
+          "batteryPct": 86,
+          "batteryHealthPct": 97,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 4529,
+          "distanceKmToday": 2.9,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T10:36:01.103Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1725,
+              "lng": 73.2248,
+              "timestamp": "2026-11-30T10:46:01.103Z",
+              "speedKmh": 18,
+              "placeName": "Mansehra Rd"
+            },
+            {
+              "lat": 34.1786,
+              "lng": 73.2304,
+              "timestamp": "2026-11-30T10:54:01.103Z",
+              "speedKmh": 22,
+              "placeName": "Mandian Chowk"
+            },
+            {
+              "lat": 34.1842,
+              "lng": 73.2356,
+              "timestamp": "2026-11-30T11:01:01.103Z",
+              "speedKmh": 0.4,
+              "placeName": "School - Beacon High"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_a1",
+              "timeLabel": "7:42 AM",
+              "title": "Left Home",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_a2",
+              "timeLabel": "8:05 AM",
+              "title": "Arrived School",
+              "placeName": "School - Beacon High",
+              "type": "arrived"
+            }
+          ],
+          "todayPickup": {
+            "personName": "Mother",
+            "phone": "+92 300 1112222",
+            "relationship": "Mother",
+            "codeWord": "Sunny Mango",
+            "schoolNotifiedAt": "2026-11-30T13:21:01.103Z"
+          }
+        },
+        {
+          "id": "kid_ali",
+          "name": "Ali",
+          "age": 6,
+          "gender": "Boy",
+          "photoUrl": "/src/assets/images/avatar_ali_1796044343777.jpg",
+          "school": "Beacon High School",
+          "className": "Grade 1-A",
+          "bloodGroup": "A+",
+          "allergies": "None",
+          "pickupPersons": [
+            "Syed (Father)",
+            "Father (+92 300 3334444)"
+          ],
+          "deviceId": "dev_ks_991203",
+          "chipId": "KS-991203",
+          "deviceType": "bracelet",
+          "status": "safe",
+          "statusLabel": "At Home",
+          "currentPlace": "Home (Abbottabad)",
+          "lat": 34.168837,
+          "lng": 73.22125,
+          "speedKmh": 0,
+          "gpsAccuracyM": 3,
+          "etaLabel": "Inside Safe Zone",
+          "batteryPct": 92,
+          "batteryHealthPct": 99,
+          "signalBars": 4,
+          "firmwareVersion": "v2.4.1",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 2868,
+          "distanceKmToday": 1.4,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T10:56:01.103Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1649,
+              "lng": 73.2175,
+              "timestamp": "2026-11-30T11:56:01.103Z",
+              "speedKmh": 4.5,
+              "placeName": "Morning Walk"
+            },
+            {
+              "lat": 34.1615,
+              "lng": 73.214,
+              "timestamp": "2026-11-30T12:11:01.103Z",
+              "speedKmh": 0.2,
+              "placeName": "Grandma's House"
+            },
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T13:36:01.103Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_l1",
+              "timeLabel": "9:10 AM",
+              "title": "Visited Grandma's House",
+              "placeName": "Grandma's House",
+              "type": "arrived"
+            },
+            {
+              "id": "tl_l2",
+              "timeLabel": "10:35 AM",
+              "title": "Returned Home",
+              "placeName": "Home (Abbottabad)",
+              "type": "arrived"
+            }
+          ]
+        },
+        {
+          "id": "kid_hira",
+          "name": "Hira",
+          "age": 5,
+          "gender": "Girl",
+          "photoUrl": "/src/assets/images/avatar_hira_1796044342612.jpg",
+          "school": "Little Stars Montessori",
+          "className": "KG-Blue",
+          "bloodGroup": "B+",
+          "allergies": "Dust",
+          "pickupPersons": [
+            "Mother",
+            "Grandma"
+          ],
+          "deviceId": "dev_ks_773920",
+          "chipId": "KS-773920",
+          "deviceType": "pony_clip",
+          "status": "safe",
+          "statusLabel": "At Park",
+          "currentPlace": "Ladies & Kids Park",
+          "lat": 34.173797,
+          "lng": 73.229224,
+          "speedKmh": 1.1,
+          "gpsAccuracyM": 5,
+          "etaLabel": "6 min to Home",
+          "batteryPct": 74,
+          "batteryHealthPct": 95,
+          "signalBars": 3,
+          "firmwareVersion": "v2.4.0",
+          "lastSyncAt": "2026-11-30T14:37:39.758Z",
+          "stepsToday": 3745,
+          "distanceKmToday": 2.1,
+          "zonesVisitedToday": 2,
+          "todayRoute": [
+            {
+              "lat": 34.1688,
+              "lng": 73.2215,
+              "timestamp": "2026-11-30T12:36:01.103Z",
+              "speedKmh": 0,
+              "placeName": "Home (Abbottabad)"
+            },
+            {
+              "lat": 34.1712,
+              "lng": 73.2255,
+              "timestamp": "2026-11-30T12:51:01.103Z",
+              "speedKmh": 4.1,
+              "placeName": "Park Walk"
+            },
+            {
+              "lat": 34.1739,
+              "lng": 73.2292,
+              "timestamp": "2026-11-30T13:01:01.103Z",
+              "speedKmh": 1.1,
+              "placeName": "Ladies & Kids Park"
+            }
+          ],
+          "timeline": [
+            {
+              "id": "tl_h1",
+              "timeLabel": "10:00 AM",
+              "title": "Left Home with Mother",
+              "placeName": "Home (Abbottabad)",
+              "type": "departed"
+            },
+            {
+              "id": "tl_h2",
+              "timeLabel": "10:18 AM",
+              "title": "Arrived Park",
+              "placeName": "Ladies & Kids Park",
+              "type": "arrived"
+            }
+          ]
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_home",
+          "name": "Home (Abbottabad)",
+          "presetType": "home",
+          "address": "Supply Bazaar Road, Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "radiusM": 160,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        },
+        {
+          "id": "zone_school",
+          "name": "School - Beacon High",
+          "presetType": "school",
+          "address": "Mandian Main Campus, Abbottabad",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "radiusM": 220,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": true,
+          "schoolHoursRange": "07:30 - 14:30"
+        },
+        {
+          "id": "zone_park",
+          "name": "Ladies & Kids Park",
+          "presetType": "park",
+          "address": "Jinnahabad Park Sector, Abbottabad",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "radiusM": 180,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "08:00 - 20:00"
+        },
+        {
+          "id": "zone_grandma",
+          "name": "Grandma's House",
+          "presetType": "grandma",
+          "address": "Bilal Town Lane 4, Abbottabad",
+          "lat": 34.1615,
+          "lng": 73.214,
+          "radiusM": 150,
+          "kidIds": [
+            "kid_ayesha",
+            "kid_ali",
+            "kid_hira"
+          ],
+          "alertOnEnter": true,
+          "alertOnLeave": true,
+          "schoolHoursOnly": false,
+          "schoolHoursRange": "00:00 - 23:59"
+        }
+      ],
+      "contacts": [
+        {
+          "id": "ec_mother",
+          "name": "Mother",
+          "phone": "+92 300 1112222",
+          "relationship": "Mother",
+          "isPrimary": true
+        },
+        {
+          "id": "ec_father",
+          "name": "Father",
+          "phone": "+92 300 3334444",
+          "relationship": "Father",
+          "isPrimary": false
+        }
+      ],
+      "sosEvents": [],
+      "alerts": [
+        {
+          "id": "al_1",
+          "type": "zone",
+          "title": "Ayesha arrived at School - Beacon High",
+          "message": "Watch KS-882341 entered the 220m safe zone on schedule.",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "locationName": "School - Beacon High",
+          "lat": 34.1842,
+          "lng": 73.2356,
+          "createdAt": "2026-11-30T11:01:01.103Z",
+          "status": "resolved",
+          "read": true
+        },
+        {
+          "id": "al_2",
+          "type": "zone",
+          "title": "Hira arrived at Ladies & Kids Park",
+          "message": "Pony Clip KS-773920 entered Ladies & Kids Park safe zone.",
+          "kidId": "kid_hira",
+          "kidName": "Hira",
+          "locationName": "Ladies & Kids Park",
+          "lat": 34.1739,
+          "lng": 73.2292,
+          "createdAt": "2026-11-30T13:01:01.103Z",
+          "status": "resolved",
+          "read": false
+        },
+        {
+          "id": "al_3",
+          "type": "system",
+          "title": "Daily 8:00 PM Summary Enabled",
+          "message": "Automatic evening safety digest is active for all 3 kids.",
+          "kidId": "kid_ali",
+          "kidName": "All Kids",
+          "locationName": "Abbottabad",
+          "lat": 34.1688,
+          "lng": 73.2215,
+          "createdAt": "2026-11-30T10:06:01.103Z",
+          "status": "resolved",
+          "read": true
+        }
+      ],
+      "voiceMessages": [
+        {
+          "id": "vm_1",
+          "kidId": "kid_ayesha",
+          "kidName": "Ayesha",
+          "text": "I am coming",
+          "sentAt": "2026-11-30T13:16:01.103Z",
+          "delivered": true
+        }
+      ],
+      "shareLinks": [],
+      "weeklyReport": [
+        {
+          "day": "Mon",
+          "distanceKm": 5.8,
+          "steps": 9240,
+          "schoolMinutes": 390,
+          "homeMinutes": 910,
+          "alertsCount": 1
+        },
+        {
+          "day": "Tue",
+          "distanceKm": 6.2,
+          "steps": 10120,
+          "schoolMinutes": 395,
+          "homeMinutes": 890,
+          "alertsCount": 0
+        },
+        {
+          "day": "Wed",
+          "distanceKm": 5.4,
+          "steps": 8810,
+          "schoolMinutes": 385,
+          "homeMinutes": 920,
+          "alertsCount": 1
+        },
+        {
+          "day": "Thu",
+          "distanceKm": 6.7,
+          "steps": 11050,
+          "schoolMinutes": 390,
+          "homeMinutes": 870,
+          "alertsCount": 0
+        },
+        {
+          "day": "Fri",
+          "distanceKm": 5.9,
+          "steps": 9640,
+          "schoolMinutes": 310,
+          "homeMinutes": 960,
+          "alertsCount": 0
+        },
+        {
+          "day": "Sat",
+          "distanceKm": 7.4,
+          "steps": 12180,
+          "schoolMinutes": 0,
+          "homeMinutes": 1120,
+          "alertsCount": 1
+        },
+        {
+          "day": "Today",
+          "distanceKm": 6.4,
+          "steps": 10430,
+          "schoolMinutes": 245,
+          "homeMinutes": 640,
+          "alertsCount": 2
+        }
+      ]
+    }
+  },
+  "phoneToAccountId": {
+    "+923001234567": "acc_syed_family",
+    "+923007654321": "acc_hassan_family",
+    "+923011000001": "acc_bot_1",
+    "+923022000002": "acc_bot_2",
+    "+923033000003": "acc_bot_3",
+    "+923044000004": "acc_bot_4",
+    "+923055000005": "acc_bot_5",
+    "+923066000006": "acc_bot_6",
+    "+923000000001": "acc_superadmin"
+  },
+  "emailToAccountId": {
+    "syed@kindershield.pk": "acc_syed_family",
+    "hassa@kindershield": "acc_hassan_family",
+    "bot1@kindershield.bot": "acc_bot_1",
+    "bot2@kindershield.bot": "acc_bot_2",
+    "bot3@kindershield.bot": "acc_bot_3",
+    "bot4@kindershield.bot": "acc_bot_4",
+    "bot5@kindershield.bot": "acc_bot_5",
+    "bot6@kindershield.bot": "acc_bot_6",
+    "superadmin@kindershield": "acc_superadmin"
+  },
+  "shareTokenToAccountAndLink": {},
+  "superadminPasswordHash": "e303d58b5bf743fe17bddcda299f7bbf:e2c062731fad1b7dab6a39fafc122e3f0d404f691b0c3f581fadf2de333fbe7dc9114b3149258781f1509415bc21aa905d3c7f44675d86948a5a4f517b2c2f91"
+}
