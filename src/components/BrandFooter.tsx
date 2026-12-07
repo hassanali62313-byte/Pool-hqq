@@ -1,5 +1,6 @@
 import React from 'react';
 import { ShieldCheck } from 'lucide-react';
+import { MonetagAds } from './MonetagAds';
 
 interface BrandFooterProps {
   showVersion?: boolean;
@@ -19,7 +20,10 @@ export const BrandFooter: React.FC<BrandFooterProps> = ({
       className={`${bgClass} border-t border-[#DBEAFE] px-4 py-4 text-center`}
       aria-label="Kinder Shield Attribution Footer"
     >
-      <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-1">
+      <div className="mx-auto flex max-w-6xl flex-col items-center justify-center gap-2">
+        <div className="w-full max-w-4xl px-2">
+          <MonetagAds zoneId="zone_ks_98214" format="banner" className="w-full" />
+        </div>
         <div className="flex items-center justify-center gap-1.5 text-sm">
           <ShieldCheck className="h-4 w-4 text-[#2563EB] shrink-0" aria-hidden="true" />
           {showVersion ? (
@@ -55,3 +59,4 @@ export const BrandFooter: React.FC<BrandFooterProps> = ({
     </footer>
   );
 };
+
