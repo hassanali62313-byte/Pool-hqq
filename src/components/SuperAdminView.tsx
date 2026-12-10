@@ -909,11 +909,6 @@ export const SuperAdminView: React.FC<SuperAdminViewProps> = ({
                 label: `Bot Fleet (${overview?.totalBotUsers || 0})`,
                 icon: <Bot className="h-4 w-4" />,
               },
-              {
-                id: 'monetag_ads',
-                label: 'Monetag Ads Manager',
-                icon: <DollarSign className="h-4 w-4" />,
-              },
             ] as const
           ).map((m) => (
             <button
@@ -1165,113 +1160,6 @@ export const SuperAdminView: React.FC<SuperAdminViewProps> = ({
           </form>
         )}
       </div>
-
-      {/* MONETAG ADS MANAGER WORKSPACE */}
-      {workspaceMode === 'monetag_ads' && (
-        <div className="ks-card p-6 space-y-6 bg-white">
-          <div className="border-b border-[#DBEAFE] pb-4 flex items-center justify-between">
-            <div>
-              <h3 className="font-display text-xl font-bold text-[#0F172A] flex items-center gap-2">
-                <DollarSign className="h-5 w-5 text-[#2563EB]" />
-                Monetag Ad Network Integration &amp; Zone Manager
-              </h3>
-              <p className="text-xs text-[#475569] mt-1">
-                Configure Monetag Zone IDs, banner ads, interstitial ads, and popunder formats to monetize app traffic seamlessly across all client sessions and footers.
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={() => onShowToast('Monetag ad settings updated successfully.')}
-              className="min-h-[40px] rounded-full bg-[#2563EB] px-5 text-xs font-bold text-white hover:bg-[#1D4ED8] flex items-center gap-1.5 cursor-pointer"
-            >
-              <Save className="h-4 w-4" />
-              Save Ad Settings
-            </button>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="space-y-4 rounded-2xl border border-[#DBEAFE] bg-[#F4F8FF] p-5">
-              <h4 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
-                <Zap className="h-4 w-4 text-[#2563EB]" />
-                Zone Configuration &amp; Formats
-              </h4>
-              <div className="space-y-3">
-                <div>
-                  <label className="block text-xs font-bold text-[#0F172A] mb-1">
-                    Monetag Zone ID / Smart Tag Key
-                  </label>
-                  <input
-                    type="text"
-                    value={monetagZoneId}
-                    onChange={(e) => setMonetagZoneId(e.target.value)}
-                    placeholder="e.g. zone_ks_98214"
-                    className="w-full min-h-[42px] rounded-xl border border-[#DBEAFE] bg-white px-3 font-mono text-sm"
-                  />
-                </div>
-                <div className="space-y-2 pt-2">
-                  <label className="flex items-center justify-between p-3 rounded-xl bg-white border border-[#DBEAFE] text-xs font-bold text-[#0F172A] cursor-pointer">
-                    <span className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        checked={monetagBannerEnabled}
-                        onChange={(e) => setMonetagBannerEnabled(e.target.checked)}
-                        className="h-4 w-4 accent-[#2563EB]"
-                      />
-                      Enable Banner Ads (Footer / Dashboard)
-                    </span>
-                    <span className="text-[10px] text-[#2563EB] bg-[#EFF6FF] px-2 py-0.5 rounded-md">Banner</span>
-                  </label>
-                  <label className="flex items-center justify-between p-3 rounded-xl bg-white border border-[#DBEAFE] text-xs font-bold text-[#0F172A] cursor-pointer">
-                    <span className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        checked={monetagInterstitialEnabled}
-                        onChange={(e) => setMonetagInterstitialEnabled(e.target.checked)}
-                        className="h-4 w-4 accent-[#2563EB]"
-                      />
-                      Enable Interstitial Ads (Action Triggers)
-                    </span>
-                    <span className="text-[10px] text-[#2563EB] bg-[#EFF6FF] px-2 py-0.5 rounded-md">Interstitial</span>
-                  </label>
-                  <label className="flex items-center justify-between p-3 rounded-xl bg-white border border-[#DBEAFE] text-xs font-bold text-[#0F172A] cursor-pointer">
-                    <span className="flex items-center gap-2">
-                      <input
-                        type="checkbox"
-                        checked={monetagPopunderEnabled}
-                        onChange={(e) => setMonetagPopunderEnabled(e.target.checked)}
-                        className="h-4 w-4 accent-[#2563EB]"
-                      />
-                      Enable Popunder / In-Page Push
-                    </span>
-                    <span className="text-[10px] text-[#2563EB] bg-[#EFF6FF] px-2 py-0.5 rounded-md">Popunder</span>
-                  </label>
-                </div>
-              </div>
-            </div>
-
-            <div className="space-y-4 rounded-2xl border border-[#DBEAFE] bg-[#F4F8FF] p-5">
-              <h4 className="text-sm font-bold text-[#0F172A] flex items-center gap-2">
-                <ExternalLink className="h-4 w-4 text-[#2563EB]" />
-                Live Ad Unit Previews
-              </h4>
-              <div className="space-y-4">
-                {monetagBannerEnabled && (
-                  <div>
-                    <p className="text-[11px] font-bold text-[#475569] mb-1">Banner Format Preview:</p>
-                    <MonetagAds zoneId={monetagZoneId} format="banner" />
-                  </div>
-                )}
-                {monetagInterstitialEnabled && (
-                  <div>
-                    <p className="text-[11px] font-bold text-[#475569] mb-1">Interstitial / Popunder Format Preview:</p>
-                    <MonetagAds zoneId={monetagZoneId} format="interstitial" />
-                  </div>
-                )}
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* UNIFIED ONE-SCREEN PORTAL: USER LIST, LIVE ONLINE/DOWN STATUS, BULK REMOVE & POSITION ALLOW */}
       {workspaceMode === 'users_access' && overview && (
